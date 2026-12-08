@@ -1,0 +1,9 @@
+project: savantenvs/fastbuild
+target: fuzz_job
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_job/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_job
+    libfuzzer: true
+    timeout: 5

@@ -1,0 +1,3 @@
+out/
+# upstream .gitignore ignores *.fdb; these are the committed fuzz_nodegraph_load seeds
+!fuzz_nodegraph_load/testsuite/*.fdb

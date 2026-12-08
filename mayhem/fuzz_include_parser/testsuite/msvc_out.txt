@@ -1,0 +1,5 @@
+a.cpp
+Note: including file: C:\src\b.h
+Note: including file:  C:\src\c.h
+Remarque : inclusion du fichier :  d.h
+warning C4100: unused

@@ -1,0 +1,5 @@
+#line 1 "C:\\src\\a.cpp"
+#line 1 "C:\\src\\b.h"
+int b;
+#line 2 "C:\\src\\a.cpp"
+  #   line 3 "x.h"

@@ -1,0 +1,10 @@
+project: savantenvs/fastbuild
+target: bfffuzzer
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/bfffuzzer/testsuite
+cmds:
+  - cmd: /mayhem/BFFFuzzer
+    libfuzzer: true
+    timeout: 5
+    dictionary: /mayhem/Code/Tools/FBuild/BFFFuzzer/bff.dict
